@@ -1,0 +1,50 @@
+body{
+  font-family: Arial, sans-serif;
+  background-image: url('https://media.istockphoto.com/id/1467350162/photo/business-performance-checklist-concept-businessman-using-laptop-doing-online-checklist-survey.jpg?s=612x612&w=0&k=20&c=VE46wyy_rsOx4SiUyCr3SksJB-bl2Hn_rHjeAXRkHy8=');
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  padding: 0;
+}
+
+.form-container {
+  background-color: rgba(255, 255, 255, 0.9);
+  margin: 50px auto;
+  padding: 30px;
+  max-width: 600px;
+  border: 2px solid #050938;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  color: #000;
+}
+
+h1, p {
+  text-align: center;
+  color: black;
+}
+
+label, legend {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  background-color: #050938;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+}

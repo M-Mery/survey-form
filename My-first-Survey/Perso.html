@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>survey-form</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="form-container">
+      <form id="survey-form">
+        <h1 id="title">Personal Info Survey</h1>
+        <p id="description">Let us know more about you!</p>
+
+        <div>
+          <label id="name-label">
+            Name:
+            <input id="name" type="text" placeholder="Enter your full name" required />
+          </label>
+        </div>
+
+        <div>
+          <label id="email-label">
+            Email:
+            <input id="email" type="email" placeholder="Enter your email" required />
+          </label>
+        </div>
+
+        <div>
+          <label id="number-label">
+            Age:
+            <input id="number" type="number" min="10" max="99" placeholder="Age" />
+          </label>
+        </div>
+
+        <div>
+          <label for="dropdown">What is your current role?</label>
+          <select id="dropdown">
+            <option value="">Select an option</option>
+            <option value="Student">Student</option>
+            <option value="job">Full-time Job</option>
+          </select>
+        </div>
+
+        <fieldset>
+          <legend>What is your gender?</legend>
+          <label>
+            <input type="radio" value="Male" name="gender" /> Male
+          </label>
+          <label>
+            <input type="radio" value="Female" name="gender" /> Female
+          </label>
+        </fieldset>
+
+        <fieldset class="skills">
+          <legend>Which skills do you have?</legend>
+          <label><input type="checkbox" name="skills" value="HTML" /> HTML</label>
+          <label><input type="checkbox" name="skills" value="CSS" /> CSS</label>
+          <label><input type="checkbox" name="skills" value="JavaScript" /> JavaScript</label>
+        </fieldset>
+
+        <div>
+          <label for="comments">Your comments:</label><br />
+          <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Write something here..."></textarea>
+        </div>
+
+        <div>
+          <button id="submit" type="submit">Submit</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
